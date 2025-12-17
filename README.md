@@ -1,16 +1,23 @@
-# React + Vite
+# React POS & Logic Engine 🛒
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 🚀 Project Overview
+A full-featured **Point of Sale (POS)** application that simulates a modern retail checkout experience. Unlike static websites, this project focuses heavily on **State Management** and **Algorithmic Logic**, allowing users to manage a dynamic shopping cart with real-time price calculations.
 
-Currently, two official plugins are available:
+**Key Technical Achievement:** Implemented a split-screen layout where the "Cart" state persists and updates instantly as users interact with the "Product" grid, utilizing complex array methods to handle updates immutably.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🛠 Tech Stack
+* **Framework:** React.js (Vite)
+* **State Management:** React Hooks (`useState`)
+* **Styling:** CSS Grid & Flexbox (Split-Screen Layout)
+* **Logic:** ES6+ Array Methods (`.map`, `.filter`, `.reduce`, `.find`)
 
-## React Compiler
+## ⚡ Key Features
+* **Complex State Logic:** Implemented a custom `addToCart` algorithm that checks if an item exists: if yes, it updates the quantity; if no, it pushes a new object to the array.
+* **Real-Time Math:** Utilized the `.reduce()` method to calculate sub-totals and grand totals dynamically on every render.
+* **Responsive Dashboard:** Designed a "Split-View" interface (similar to Square/Shopify POS) that adapts from a 2-column desktop view to a stacked mobile view using CSS Grid.
+* **Visual Polish:** Implemented "Spotlight" gradients and `mix-blend-mode` to create a high-end product aesthetic.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📦 How to Run Locally
+1. Clone the repository
+2. `npm install`
+3. `npm run dev`
